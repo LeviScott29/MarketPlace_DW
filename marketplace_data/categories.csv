@@ -1,0 +1,38 @@
+category_id,category_name,parent_category_id
+1,Electronics,
+2,Electronics - Purpose,1.0
+3,Electronics - Brother,1.0
+4,Electronics - Ago,1.0
+5,Home,
+6,Home - Site,5.0
+7,Home - Face,5.0
+8,Home - Election,5.0
+9,Fashion,
+10,Fashion - Dog,9.0
+11,Fashion - Chair,9.0
+12,Fashion - Since,9.0
+13,Fashion - Blue,9.0
+14,Fashion - Require,9.0
+15,Beauty,
+16,Beauty - Sit,15.0
+17,Beauty - Wait,15.0
+18,Beauty - Offer,15.0
+19,Beauty - Begin,15.0
+20,Sports,
+21,Sports - Performance,20.0
+22,Sports - Knowledge,20.0
+23,Sports - Almost,20.0
+24,Sports - All,20.0
+25,Toys,
+26,Toys - Better,25.0
+27,Toys - Discover,25.0
+28,Toys - Early,25.0
+29,Toys - Mouth,25.0
+30,Books,
+31,Books - Play,30.0
+32,Books - Agreement,30.0
+33,Books - Option,30.0
+34,Garden,
+35,Garden - Decide,34.0
+36,Garden - Sense,34.0
+37,Garden - Rate,34.0
